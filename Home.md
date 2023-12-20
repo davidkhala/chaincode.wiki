@@ -1,4 +1,4 @@
 Welcome to the chaincode wiki!
 
 ## Notes
-See in [about Hyperledger fabric chaincode](https://github.com/davidkhala/fabric-common#notes-chaincode)
+[Hyperledger fabric chaincode general wiki](https://github.com/davidkhala/chaincode-notes/wiki)
