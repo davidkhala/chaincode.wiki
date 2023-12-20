@@ -8,4 +8,7 @@ chaincode container panic due to:
 evaluate call to endorser returned error due to:
 - Blank function name passed
 
-
+Multiple Contracts 
+- By default, the first contract in the `contractapi.NewChaincode(...)` is the default contract. Call to default contract public function doesn't need to specify namespace
+- Contract namespace is the contract's struct name
+- Call to public function in contract, the first parameter (aka `fcn`) should be in format of `${contract namespace}:${public function name}`
